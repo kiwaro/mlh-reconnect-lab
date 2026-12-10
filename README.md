@@ -7,4 +7,4 @@ Linux/macOS：运行 `python3 -m unittest -v` 和 `python3 reconnect.py demo.jso
 
 示例结果：应用 `update paragraph`，最后确认序号为 8，需从序号 9 重放。
 
-The optional dev container config pins Python 3.12 and runs the unit tests on setup. This project was tested locally; a live Codespace and an MLH submission have not been verified.
+The optional dev container config pins Python 3.12 and runs the unit tests on setup. Verified in GitHub Codespaces: all seven unit tests passed, and the CLI demo reported the missing sequence 9.
